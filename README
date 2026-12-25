@@ -1,0 +1,10 @@
+# Lyriscan Songs
+
+Free song packs for [Lyriscan](https://play.google.com/store/apps/details?id=com.volsa.lyriscan), the
+Android app that turns photos of sheet music into notes, chords and lyrics you can play and practice.
+
+Download the packs in the app: **+ → Free songs**. This repository only hosts the files the app
+downloads, in the release `packs-1`.
+
+The songs are in the public domain; our settings are released under CC0 1.0. The composer,
+sources and rights of each song are in `catalog.json` in the release.
